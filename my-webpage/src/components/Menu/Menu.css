@@ -1,0 +1,19 @@
+.menu {
+  padding: 2rem;
+  background: #ffe4e1; /* light pink */
+}
+.menu h2 {
+  color: #d63384;
+  text-align: center;
+}
+.menu ul {
+  list-style: none;
+  padding: 0;
+}
+.menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #fff;
+  color: #d63384;
+}

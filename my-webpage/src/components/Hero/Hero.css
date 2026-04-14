@@ -1,0 +1,10 @@
+.hero {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  color: #d63384; /* deep pink */
+}
+.hero h2 {
+  margin-bottom: 0.5rem;
+  color: #ff69b4; /* hot pink */
+}
